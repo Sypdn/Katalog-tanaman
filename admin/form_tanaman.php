@@ -1,5 +1,5 @@
 <?php
-// This form is included only after its parent page has checked the admin session.
+// Formulir ini hanya disertakan setelah halaman induknya memeriksa sesi admin.
 if (!isset($categories)) {
     http_response_code(404);
     exit;
