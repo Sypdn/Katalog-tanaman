@@ -1,0 +1,7 @@
+.admin-page--tanaman .admin-card > .admin-top { margin-bottom: 18px; }
+.admin-page--tanaman .admin-top p { margin: 0; color: var(--muted); }
+.admin-page--tanaman .admin-table th:last-child { width: 300px; }
+
+@media (max-width: 650px) {
+  .admin-page--tanaman .admin-table th:last-child { width: auto; }
+}

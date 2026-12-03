@@ -1,0 +1,11 @@
+.admin-page--kategori .admin-form { max-width: 540px; }
+.admin-page--kategori .admin-card + .admin-card { margin-top: 22px; }
+.admin-page--kategori .admin-table th:nth-child(2),
+.admin-page--kategori .admin-table td:nth-child(2) { width: 150px; }
+.admin-page--kategori .admin-table th:last-child { width: 240px; }
+
+@media (max-width: 650px) {
+  .admin-page--kategori .admin-table th:nth-child(2),
+  .admin-page--kategori .admin-table td:nth-child(2),
+  .admin-page--kategori .admin-table th:last-child { width: auto; }
+}

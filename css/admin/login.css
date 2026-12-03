@@ -1,0 +1,53 @@
+.admin-login-page {
+  display: grid;
+  min-height: 100vh;
+  place-items: center;
+  padding: 28px 16px;
+  background:
+    radial-gradient(ellipse at 18% 18%, rgba(47, 127, 185, .2), transparent 34rem),
+    radial-gradient(ellipse at 82% 86%, rgba(116, 87, 206, .15), transparent 32rem),
+    var(--bg);
+  color: var(--ink);
+}
+
+.login-wrap { width: min(440px, 100%); margin: auto; }
+.login-wrap > .brand { margin: 0 0 15px 4px; }
+
+.login-card {
+  padding: clamp(24px, 6vw, 36px);
+  border: 1px solid #2d3d50;
+  border-radius: 20px;
+  background: linear-gradient(145deg, rgba(21, 31, 45, .98), rgba(14, 21, 32, .98));
+  box-shadow: 0 24px 70px rgba(0, 0, 0, .35), 0 0 0 1px rgba(57, 189, 240, .06);
+}
+
+.login-card h1 { margin: 8px 0 10px; font-size: clamp(1.8rem, 7vw, 2.2rem); }
+.login-card > p { margin-bottom: 22px; color: var(--muted); }
+.login-card form { display: grid; gap: 16px; }
+.login-card label { display: grid; gap: 7px; margin: 0; font-weight: 700; }
+
+.login-card input {
+  width: 100%;
+  min-height: 46px;
+  padding: 11px 13px;
+  border: 1px solid #354456;
+  border-radius: 9px;
+  background: #0c131d;
+  color: var(--ink);
+  font: inherit;
+}
+
+.login-card input:focus {
+  outline: 2px solid rgba(57, 189, 240, .38);
+  border-color: var(--green);
+}
+
+.login-card button { width: 100%; margin-top: 3px; border: 0; cursor: pointer; }
+.login-error { padding: 12px 14px; border: 1px solid #713d43; border-radius: 9px; background: #311d24; color: #ffb9b8; }
+.login-back { display: inline-flex; min-height: 44px; align-items: center; margin: 8px 0 0 4px; color: #b7c8d8; }
+.login-back:hover { color: var(--green); }
+
+@media (max-width: 420px) {
+  .admin-login-page { padding: 20px 14px; }
+  .login-card { border-radius: 16px; }
+}

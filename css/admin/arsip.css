@@ -1,0 +1,23 @@
+.admin-page--arsip .archive-intro {
+  margin: 0 0 18px;
+  padding: 13px 15px;
+  border: 1px solid rgba(57, 189, 240, .18);
+  border-radius: 11px;
+  background: #112332;
+  color: #b9c9d8;
+}
+
+.admin-page--arsip .archive-empty {
+  padding: clamp(18px, 4vw, 30px);
+  border: 1px dashed #354456;
+  border-radius: 13px;
+  background: rgba(9, 13, 20, .24);
+}
+
+.admin-page--arsip .archive-empty p { margin-bottom: 18px; }
+.admin-page--arsip .admin-table th:last-child { width: 210px; }
+
+@media (max-width: 650px) {
+  .admin-page--arsip .admin-table th:last-child { width: auto; }
+  .admin-page--arsip .archive-empty .admin-btn { width: 100%; }
+}
