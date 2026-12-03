@@ -1,0 +1,10 @@
+# Sisa pengujian browser, bukan bagian dari proyek
+.tmpchrome*/
+tmp
+tmp-*
+
+# Berkas editor dan sistem
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
