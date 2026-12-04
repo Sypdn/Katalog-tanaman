@@ -22,6 +22,7 @@ $navigation = [
     ['label' => 'Kelola Tanaman', 'href' => 'tanaman.php', 'active' => in_array($currentPage, $plantPages, true)],
     ['label' => 'Kategori', 'href' => 'kategori.php', 'active' => in_array($currentPage, $categoryPages, true)],
     ['label' => 'Arsip Tanaman', 'href' => 'arsip.php', 'active' => $currentPage === 'arsip.php'],
+    ['label' => 'Akun Admin', 'href' => 'akun.php', 'active' => $currentPage === 'akun.php'],
 ];
 ?>
 <!DOCTYPE html>
