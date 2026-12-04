@@ -47,7 +47,7 @@ Halaman publik berupa satu halaman (`index.php`) yang berpindah bagian lewat has
 | Kelola Kategori | Daftar kategori beserta jumlah tanaman |
 | Tambah dan Hapus Kategori | Kategori yang masih dipakai tanaman tidak bisa dihapus |
 | Arsip Tanaman | Sembunyikan tanaman dari katalog tanpa menghapus, lalu pulihkan atau hapus permanen |
-| Akun Admin | Ubah username dan password setelah mengonfirmasi password saat ini |
+| Akun Admin | Ubah nama admin, username, dan password setelah mengonfirmasi password saat ini |
 | Logout Admin | Keluar dari sesi |
 
 ## Kebutuhan
@@ -120,7 +120,7 @@ Atur lewat variabel lingkungan hosting. Jika panel tidak menyediakannya, ubah ni
 - Foto: JPG, PNG, atau WEBP, maksimal 2 MB. Pakai foto milik sendiri atau yang berizin.
 - **Arsipkan** menyembunyikan tanaman dari katalog tanpa menghapus datanya. Tanaman bisa dipulihkan dari halaman **Arsip Tanaman**.
 - **Hapus** bersifat permanen dan selalu meminta konfirmasi.
-- Di halaman **Akun Admin**, username dapat diubah dan password baru bersifat opsional. Password saat ini wajib dikonfirmasi untuk menyimpan perubahan; password baru minimal 10 karakter.
+- Di halaman **Akun Admin**, nama admin dan username dapat diubah, sementara password baru bersifat opsional. Password saat ini wajib dikonfirmasi untuk menyimpan perubahan; password baru minimal 10 karakter.
 - Kategori yang masih dipakai tanaman, termasuk yang diarsipkan, tidak bisa dihapus. Pindahkan tanamannya ke kategori lain lewat Edit.
 
 ## Basis data
